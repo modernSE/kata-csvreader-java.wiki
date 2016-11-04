@@ -1,1 +1,1 @@
-CAS Softare AG
+Modern Software Engineering 
