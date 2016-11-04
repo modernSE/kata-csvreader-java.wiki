@@ -4,6 +4,7 @@ This is a maven project. You can import it into all Java IDEs. You can also code
 
 ## Steps
 It is better not to spoiler here, so you will have some unforseen refactorings.
+
 1. Feature
 2. Feature
 3. Feature
